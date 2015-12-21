@@ -1,3 +1,3 @@
-![line.jpg](/pics/line.jpg)
-[[https://github.com/username/blog.wiki/master/pics/line.jpg|alt=octocat]]
+![line.jpg](/pics/line.jpeg)
+[[https://github.com/username/blog.wiki/master/pics/line.jpeg|alt=octocat]]
 bla bla `2015-12-20`
