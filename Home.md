@@ -2,6 +2,4 @@
 
 * bla bla `2015-12-20`
 
-$$
-f(x,y) = x y
-$$
+Hypothesis: $h_\theta(x) = \theta_0 + \theta_1x$
